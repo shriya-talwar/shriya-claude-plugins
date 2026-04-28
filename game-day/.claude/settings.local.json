@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__datadog-mcp__search_datadog_events"
+    ]
+  }
+}
